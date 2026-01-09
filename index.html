@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简单登录网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 登录界面 -->
+        <div id="login-form" class="form-container">
+            <h2>登录</h2>
+            <form>
+                <input type="email" id="login-email" placeholder="邮箱" required>
+                <input type="password" id="login-password" placeholder="密码" required>
+                <button type="button" id="login-btn">登录</button>
+            </form>
+            <p>没有账户？<span id="show-register" class="link">注册</span></p>
+        </div>
+
+        <!-- 注册界面 -->
+        <div id="register-form" class="form-container hidden">
+            <h2>注册</h2>
+            <form>
+                <input type="email" id="register-email" placeholder="邮箱" required>
+                <input type="password" id="register-password" placeholder="密码" required>
+                <button type="button" id="register-btn">注册</button>
+            </form>
+            <p>已有账户？<span id="show-login" class="link">登录</span></p>
+        </div>
+
+        <!-- 主页面 -->
+        <div id="main-content" class="hidden">
+            <h1>欢迎！</h1>
+            <p>您已成功登录。</p>
+            <button id="logout-btn">退出登录</button>
+        </div>
+    </div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
